@@ -9,7 +9,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-// CLASE ACTIVO (Dentro del mismo archivo para evitar errores de enlace)
+// Implementación de interfaz para Halliburton - CLASE ACTIVO (Dentro del mismo archivo para evitar errores de enlace)
 class Activo {
     private String codigo, nombre, categoria, marca, serie, responsable, ubicacion, fechaRegistro, estado;
 
