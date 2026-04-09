@@ -2,3 +2,5 @@ language: java
 jdk: openjdk8
 script:
   - javac src/controlactivoscampo/*.java     
+  # trigger build
+  
