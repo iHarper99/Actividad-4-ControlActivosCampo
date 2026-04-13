@@ -1,0 +1,5 @@
+Codigo,Nombre,Categoria,Marca,Serie,Responsable,Ubicacion,Fecha,Estado
+001,Taladro,Herramienta,Bosch,S1,Juan,Pozo A,2026-01-01,Disponible
+002,Llave de impacto,Herramienta,Makita,S2,Carlos,Pozo B,2026-01-05,Asignado
+003,Generador,Equipo,Honda,S3,Luis,Taller,2026-01-07,Mantenimiento
+78374,EJEMPLO,HTTA,BOSHC,SSSS,HECTOR,PATIO,2026-04-13,Disponible

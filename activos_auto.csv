@@ -1,0 +1,14 @@
+001,Taladro,Herramienta,Bosch,S1,Juan,Pozo A,2026-01-01,Disponible
+002,Llave de impacto,Herramienta,Makita,S2,Carlos,Pozo B,2026-01-05,Asignado
+003,Generador,Equipo,Honda,S3,Luis,Taller,2026-01-07,Mantenimiento
+004,PRUEBA,HERRAMIENTA,TRUPER,2345,CLAUDIA,PATIO,2026-04-13,Disponible
+AUTO005,Activo Demo 5,Equipo,MarcaX,SER5,Responsable 5,Campo 1,2026-04-13,Disponible
+AUTO006,Activo Demo 6,Equipo,MarcaX,SER6,Responsable 6,Campo 2,2026-04-13,Asignado
+AUTO007,Activo Demo 7,Equipo,MarcaX,SER7,Responsable 7,Campo 3,2026-04-13,Mantenimiento
+AUTO008,Activo Demo 8,Equipo,MarcaX,SER8,Responsable 8,Campo 4,2026-04-13,Disponible
+AUTO009,Activo Demo 9,Equipo,MarcaX,SER9,Responsable 9,Campo 1,2026-04-13,Asignado
+AUTO010,Activo Demo 10,Equipo,MarcaX,SER10,Responsable 10,Campo 2,2026-04-13,Mantenimiento
+AUTO011,Activo Demo 11,Equipo,MarcaX,SER11,Responsable 11,Campo 3,2026-04-13,Disponible
+AUTO012,Activo Demo 12,Equipo,MarcaX,SER12,Responsable 12,Campo 4,2026-04-13,Asignado
+AUTO013,Activo Demo 13,Equipo,MarcaX,SER13,Responsable 13,Campo 1,2026-04-13,Mantenimiento
+AUTO014,Activo Demo 14,Equipo,MarcaX,SER14,Responsable 14,Campo 2,2026-04-13,Disponible
